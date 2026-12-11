@@ -4,8 +4,8 @@
  "payload": {
   "format": "freemediabros-update/1",
   "channel": "stable",
-  "sequence": 1,
-  "issued_at": "2026-12-11T21:18:17Z",
+  "sequence": 2,
+  "issued_at": "2026-12-11T21:18:19Z",
   "version": "1.0.1",
   "min_launcher_api": 1,
   "critical": false,
@@ -79,5 +79,5 @@
    "size": 244185
   }
  },
- "signature": "Rr7/Qt86AKHX9VJVJNA3bqJrx/CH8ojbUiC0gAGIw6BkGsfttfjW9tiU4KpyWJKvZB6IbwYpnjNufonjQ4HeCQ=="
+ "signature": "X40xpvCXzYhJJMjHTHocRWM704G31MLYH7h0hNtpeR90arIhItioxVzacJ8COnqktDukqOGXfUOj92Pc2JS8Ag=="
 }

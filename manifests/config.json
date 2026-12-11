@@ -3,9 +3,9 @@
  "key_id": "fmb-ed25519-20261211-e1dd",
  "payload": {
   "format": "freemediabros-config/1",
-  "sequence": 10,
-  "issued_at": "2026-12-11T21:18:17Z",
+  "sequence": 11,
+  "issued_at": "2026-12-11T21:18:19Z",
   "values": {}
  },
- "signature": "6UYEomnwAIBe1OAP85IqbOsKIzynMBwsgF/uFW6GPfAx+sAKMyFS84Zh9x7cxD3nz9ZuBEE0ZXQmAAZAAOt+AA=="
+ "signature": "NtlFi8SouDo9mqjChESCgNN3S9HH+/MyDgnLif6QY5gvvVyxvVqvH5dpYVrBw+eS1Dwv0bw0eAAuucQ/bC53Cg=="
 }
