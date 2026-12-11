@@ -1,0 +1,7 @@
+{
+  "format": "freemediabros-connection-settings/1",
+  "trace_urls": ["https://www.cloudflare.com/cdn-cgi/trace", "https://1.1.1.1/cdn-cgi/trace"],
+  "recheck_minutes": 5,
+  "default_dns": "1.1.1.1",
+  "restricted_ports": [443, 8443, 2053, 2083, 2087, 2096]
+}

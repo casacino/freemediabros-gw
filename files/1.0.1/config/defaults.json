@@ -1,0 +1,51 @@
+{
+  "browser": {
+    "search_engine": "duckduckgo",
+    "custom_search": "",
+    "start_page": "hub",
+    "restore_tabs": true,
+    "history_enabled": true,
+    "prefer_https": true,
+    "allow_http": true,
+    "default_desktop": null,
+    "javascript": true,
+    "link_preview": true,
+    "navigation_gestures": true,
+    "downloads_enabled": true,
+    "max_download_mb": 1024,
+    "append_product_token": false
+  },
+  "search_engines": {
+    "duckduckgo": {"name": "DuckDuckGo", "template": "https://duckduckgo.com/?q=%s"},
+    "startpage": {"name": "Startpage", "template": "https://www.startpage.com/do/search?q=%s"},
+    "brave": {"name": "Brave Search", "template": "https://search.brave.com/search?q=%s"},
+    "qwant": {"name": "Qwant", "template": "https://www.qwant.com/?q=%s"},
+    "ecosia": {"name": "Ecosia", "template": "https://www.ecosia.org/search?q=%s"},
+    "google": {"name": "Google", "template": "https://www.google.com/search?q=%s"},
+    "bing": {"name": "Bing", "template": "https://www.bing.com/search?q=%s"}
+  },
+  "appearance": {
+    "theme": "auto",
+    "show_sidebar": true,
+    "compact_toolbar": false
+  },
+  "privacy": {
+    "close_private_on_exit": true
+  },
+  "performance": {
+    "live_tabs": 3,
+    "progress_interval": 0.25,
+    "low_power": false
+  },
+  "updates": {
+    "auto_check": true,
+    "check_hours": 24,
+    "channel": null
+  },
+  "license": {
+    "check_hours": 24
+  },
+  "network": {
+    "gateway_override": null
+  }
+}

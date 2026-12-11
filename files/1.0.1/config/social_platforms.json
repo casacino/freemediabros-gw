@@ -1,0 +1,21 @@
+{
+  "format": "freemediabros-social-platforms/1",
+  "platforms": [
+    {"id": "instagram", "name": "Instagram", "url": "https://www.instagram.com/", "category": "Redes", "symbol": "camera", "color": "#D6336C", "monogram": "Ig", "ua": "mobile"},
+    {"id": "tiktok", "name": "TikTok", "url": "https://www.tiktok.com/", "category": "Vídeo", "symbol": "music.note", "color": "#111111", "monogram": "Tk", "ua": "desktop"},
+    {"id": "x", "name": "X", "url": "https://x.com/", "category": "Redes", "symbol": "text.bubble", "color": "#1F2328", "monogram": "X", "ua": "auto"},
+    {"id": "facebook", "name": "Facebook", "url": "https://www.facebook.com/", "category": "Redes", "symbol": "person.2", "color": "#2D62C9", "monogram": "Fb", "ua": "auto"},
+    {"id": "threads", "name": "Threads", "url": "https://www.threads.com/", "category": "Redes", "symbol": "at", "color": "#2A2A2A", "monogram": "Th", "ua": "auto"},
+    {"id": "youtube", "name": "YouTube", "url": "https://www.youtube.com/", "category": "Vídeo", "symbol": "play.rectangle", "color": "#D93025", "monogram": "Yt", "ua": "auto"},
+    {"id": "reddit", "name": "Reddit", "url": "https://www.reddit.com/", "category": "Comunidades", "symbol": "bubble.left.and.bubble.right", "color": "#E8551C", "monogram": "Rd", "ua": "auto"},
+    {"id": "telegram", "name": "Telegram Web", "url": "https://web.telegram.org/k/", "category": "Mensajería", "symbol": "paperplane", "color": "#2A9BD8", "monogram": "Tg", "ua": "desktop"},
+    {"id": "whatsapp", "name": "WhatsApp Web", "url": "https://web.whatsapp.com/", "category": "Mensajería", "symbol": "phone.bubble", "color": "#1FA855", "monogram": "Wa", "ua": "desktop"},
+    {"id": "discord", "name": "Discord", "url": "https://discord.com/app", "category": "Comunidades", "symbol": "person.3", "color": "#5865D9", "monogram": "Dc", "ua": "desktop"},
+    {"id": "snapchat", "name": "Snapchat Web", "url": "https://www.snapchat.com/web", "category": "Mensajería", "symbol": "camera.viewfinder", "color": "#E3C800", "monogram": "Sc", "ua": "desktop"},
+    {"id": "linkedin", "name": "LinkedIn", "url": "https://www.linkedin.com/", "category": "Profesional", "symbol": "briefcase", "color": "#1C66B5", "monogram": "In", "ua": "auto"},
+    {"id": "pinterest", "name": "Pinterest", "url": "https://www.pinterest.com/", "category": "Redes", "symbol": "pin", "color": "#C8232C", "monogram": "Pi", "ua": "auto"},
+    {"id": "twitch", "name": "Twitch", "url": "https://www.twitch.tv/", "category": "Vídeo", "symbol": "tv", "color": "#8A43F0", "monogram": "Tw", "ua": "auto"},
+    {"id": "bluesky", "name": "Bluesky", "url": "https://bsky.app/", "category": "Redes", "symbol": "cloud", "color": "#1C7CF0", "monogram": "Bs", "ua": "auto"},
+    {"id": "mastodon", "name": "Mastodon", "url": "https://mastodon.social/", "category": "Comunidades", "symbol": "globe", "color": "#5B4DD6", "monogram": "Ms", "ua": "auto"}
+  ]
+}

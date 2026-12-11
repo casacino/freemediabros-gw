@@ -1,0 +1,18 @@
+{
+  "format": "freemediabros-palette/1",
+  "colors": {
+    "ink": {"hex": "#0F1115", "use": "fondo oscuro"},
+    "graphite": {"hex": "#1A1E25", "use": "superficies oscuras"},
+    "slate": {"hex": "#5B6B7F", "use": "texto secundario, iconos neutros"},
+    "mist": {"hex": "#F4F1EC", "use": "fondo claro cálido"},
+    "signal_coral": {"hex": "#FF5A3C", "use": "acento principal, acciones"},
+    "free_teal": {"hex": "#19C2A6", "use": "protección verificada, éxito"},
+    "amber": {"hex": "#F5A524", "use": "estado desconocido, avisos"},
+    "alert_red": {"hex": "#E5484D", "use": "sin protección, errores"},
+    "sky": {"hex": "#4C8DFF", "use": "información, enlaces"}
+  },
+  "typography": {
+    "app": "Fuente del sistema de iPadOS (SF Pro) con diseño 'rounded' en títulos",
+    "admin": "system-ui, Ubuntu, sans-serif; monoespaciada: ui-monospace, 'Ubuntu Mono'"
+  }
+}
