@@ -1,0 +1,25 @@
+{
+ "format": "freemediabros-revocations/1",
+ "key_id": "fmb-ed25519-20261211-e1dd",
+ "payload": {
+  "format": "freemediabros-revocations/1",
+  "sequence": 8,
+  "issued_at": "2026-12-11T20:50:22Z",
+  "revoked": [
+   {
+    "license_id": "FMB-L-DB9YDB2D9QCX",
+    "at": "2026-12-11T20:33:53Z"
+   },
+   {
+    "license_id": "FMB-L-3XPQDPSQQNG6",
+    "at": "2026-12-11T20:49:00Z"
+   },
+   {
+    "license_id": "FMB-L-NPBXGQSRV834",
+    "at": "2026-12-11T20:48:59Z"
+   }
+  ],
+  "suspended": []
+ },
+ "signature": "2zFvVUF16bYBeuwvqPO9TRRlst846+lMEdtXrWnUz8C7x3P0u/8kW3Q2pkbZwkOuO9XPs7ZHak8dlEpnj9udDg=="
+}

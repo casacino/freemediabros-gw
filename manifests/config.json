@@ -1,0 +1,11 @@
+{
+ "format": "freemediabros-config/1",
+ "key_id": "fmb-ed25519-20261211-e1dd",
+ "payload": {
+  "format": "freemediabros-config/1",
+  "sequence": 8,
+  "issued_at": "2026-12-11T20:50:22Z",
+  "values": {}
+ },
+ "signature": "X4qZApvSMn60thlh05iTUHb2aGnZiRgMoO+gI15XLUy/iYw0todtJhVLihMRNF0DdorwrK3sUrgCi3vGlfvWAw=="
+}
